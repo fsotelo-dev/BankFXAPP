@@ -1,4 +1,4 @@
-package org.example.Controllers;
+package org.example.Bank_APP_JavaFX;
 
 /**
  * @author Freddy Sotelo
